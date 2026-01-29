@@ -1,0 +1,5 @@
+CLASS zbp_dr_booksuppl_m DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF zdr_i_travel_m.
+ENDCLASS.
+
+CLASS zbp_dr_booksuppl_m IMPLEMENTATION.
+ENDCLASS.

@@ -1,0 +1,6 @@
+@EndUserText.label: 'SERVICE DEFINITION MANAGED'
+define service ZDR_SR_TRAVEL_M {
+  expose ZDR_C_TRAVEL_M;
+  expose ZDR_C_BOOKING_M;
+  expose ZDR_C_BOOKSUPPL_M;
+}

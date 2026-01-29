@@ -1,0 +1,5 @@
+@EndUserText.label: 'APPROVER APPLICATION'
+define service ZDR_UI_TRAVEL_APPROVER_M {
+  expose ZDR_C_TRAVEL_APPROVER_M;
+  expose ZDR_C_BOOKING_APPROVER_M;
+}
